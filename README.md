@@ -7,7 +7,6 @@ A full-stack Smart Campus Management System designed to manage students, faculty
 * React.js
 * Tailwind CSS
 * Node.js
-* Express.js
 * MongoDB
 
 ## Features
